@@ -1,7 +1,8 @@
-/* Tailwind source for index.html. Run `npm run build` after changing this file
-   or after using a new Tailwind class in index.html. */
+/* Tailwind source for the site. Run `npm run build` after changing this file
+   or after using a new Tailwind class in template.html or render.js. */
 @import "tailwindcss" source(none);
 @source "./.build.html";
+@source "./render.js";
 
 @theme inline {
   --color-*: initial;
@@ -36,6 +37,7 @@
     --blue-ink: #86b6ff;
     --green: #10b981;
     --green-ink: #4fe0a5;
+    --node: #0a7a55;
     --grid: rgb(170 200 235 / 0.05);
     --lit-blue: rgb(31 107 245 / 0.34);
     --lit-green: rgb(16 185 129 / 0.26);
@@ -56,6 +58,7 @@
     --blue-ink: #1450c4;
     --green: #0c9a6c;
     --green-ink: #076a4a;
+    --node: #0a7a55;
     --grid: rgb(24 60 100 / 0.06);
     --lit-blue: rgb(31 107 245 / 0.2);
     --lit-green: rgb(16 185 129 / 0.2);
@@ -338,6 +341,41 @@
     color: #d5e0ec;
     tab-size: 4;
   }
+  .codes {
+    display: grid;
+  }
+  .js .codes > * {
+    grid-area: 1 / 1;
+  }
+  .js .codes > :not(.on) {
+    visibility: hidden;
+  }
+  .files {
+    display: flex;
+    gap: 0.25rem;
+  }
+  .files button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding-inline: 0.8rem;
+    border-radius: 10px;
+    color: var(--soft);
+  }
+  .files button[aria-selected="true"] {
+    color: #fff;
+    background: var(--blue);
+  }
+  .files #code-b[aria-selected="true"] {
+    background: var(--node);
+  }
+  .photo {
+    border: 1px solid var(--line);
+    box-shadow:
+      0 0 0 5px var(--glass),
+      var(--shadow);
+  }
   .code .k {
     color: #86b6ff;
   }
@@ -428,12 +466,35 @@
     border-color: var(--blue-ink);
     transform: translateY(-2px);
   }
-  .badge-python {
+  /* Python is blue and Node.js is green everywhere */
+  .badge.is-python,
+  .tag.is-python,
+  .tile.is-python {
     background: var(--blue);
     border-color: transparent;
+    box-shadow: none;
     color: #fff;
+    font-weight: 600;
   }
-  .badge-python .ic {
+  .badge.is-node,
+  .tag.is-node,
+  .tile.is-node {
+    background: var(--node);
+    border-color: transparent;
+    box-shadow: none;
+    color: #fff;
+    font-weight: 600;
+  }
+  .tile {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 20px;
+  }
+  .badge.is-node .ic,
+  .badge.is-python .ic {
     color: #fff;
   }
   .badge-plain {
@@ -576,6 +637,14 @@
   .panes li::marker {
     color: var(--green-ink);
   }
+  html:not(.js) .files {
+    display: none;
+  }
+  @media (max-width: 859px) {
+    html:not(.js) .nav {
+      display: none;
+    }
+  }
   html:not(.js) .tabs {
     display: none;
   }
@@ -599,11 +668,6 @@
     box-shadow: inset 0 0 0 1px var(--line);
     font: 450 0.8125rem / 1.35 var(--font-mono);
     color: var(--ink);
-  }
-  .tag-python {
-    background: var(--blue);
-    box-shadow: none;
-    color: #fff;
   }
   .card-link {
     display: inline-flex;
@@ -680,10 +744,10 @@
     .when {
       text-align: right;
     }
-    .timeline > li:first-child::before {
+    .timeline > li[data-card]::before {
       top: 36px;
     }
-    .timeline > li:first-child .when {
+    .timeline > li[data-card] .when {
       padding-top: 32px;
     }
   }

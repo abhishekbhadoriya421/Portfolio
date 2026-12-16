@@ -1,20 +1,20 @@
-// Refreshes the Tailwind CSS inside index.html.
-// You only need this after adding a new Tailwind class or editing tailwind.css.
-// Plain text edits in index.html need no build.
+// npm run build: compiles Tailwind into template.html, then makes index.html from content.json.
+// node build.mjs --content: skips Tailwind. Enough after editing content.json by hand.
 import { readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { execSync } from 'node:child_process';
+import { render } from './render.js';
 
-const page = readFileSync('index.html', 'utf8');
+let template = readFileSync('template.html', 'utf8');
 
-// Tailwind reads the markup only, without the old CSS, so unused classes drop out.
-writeFileSync('.build.html', page.replace(/<style[\s\S]*?<\/style>/g, ''));
-execSync('npx @tailwindcss/cli -i tailwind.css -o .build.css --minify', { stdio: 'inherit' });
-const css = readFileSync('.build.css', 'utf8').trim();
+if (!process.argv.includes('--content')) {
+  writeFileSync('.build.html', template.replace(/<style[\s\S]*?<\/style>/g, ''));
+  execSync('npx @tailwindcss/cli -i tailwind.css -o .build.css --minify', { stdio: 'inherit' });
+  const css = readFileSync('.build.css', 'utf8').trim();
+  template = template.replace(/(<style id="tailwind">)[\s\S]*?(<\/style>)/, (_, open, close) => open + css + close);
+  writeFileSync('template.html', template);
+  rmSync('.build.html');
+  rmSync('.build.css');
+}
 
-const slot = /(<style id="tailwind">)[\s\S]*?(<\/style>)/;
-if (!slot.test(page)) throw new Error('index.html has no <style id="tailwind"> block');
-writeFileSync('index.html', page.replace(slot, (_, open, close) => open + css + close));
-
-rmSync('.build.html');
-rmSync('.build.css');
-console.log(`index.html updated, ${(css.length / 1024).toFixed(0)} KB of CSS`);
+writeFileSync('index.html', render(template, JSON.parse(readFileSync('content.json', 'utf8'))));
+console.log('index.html updated');

@@ -1,0 +1,598 @@
+{
+  "name": "Abhishek Bhadoriya",
+  "jobTitle": "Software Developer",
+  "employer": "Samarth E-Gov",
+  "city": "Faridabad",
+  "region": "Haryana",
+  "country": "India",
+  "photo": "",
+  "headline": "Python and Node.js backend developer who turns 10-hour jobs into 3-hour ones.",
+  "intro": "I build APIs, queues and live dashboards with Node.js, and AI and data projects with Python.",
+  "resumeFile": "Abhishek_Bhadoriya_Resume.pdf",
+  "links": {
+    "email": "abhishekbhadauria421@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/abhishek-bhadoriya-5445071a0/",
+    "github": "https://github.com/abhishekbhadoriya421"
+  },
+  "demoCaption": "A small model, in Python and Node.js, of the student-promotion system I led at work: up to 100,000 students within an hour, in batches of 5,000. This run is a simulation.",
+  "about": {
+    "lead": "I'm a backend-focused full-stack developer from Faridabad, India. For more than 2.5 years I've built education software at Samarth E-Gov, from the first database table to a running service on AWS.",
+    "paragraphs": [
+      "Most of my work is the part users never see: batch jobs, queues, slow SQL, and the dashboards that show administrators what is happening. I led the team that built our student-promotion system from scratch.",
+      "Next, I'm heading into AI engineering. I'm studying for my MCA at Lovely Professional University and building AI and machine-learning projects in Python."
+    ],
+    "stepsTitle": "How I fix a slow job",
+    "steps": [
+      {
+        "icon": "gauge",
+        "title": "Measure it",
+        "text": "Find the query or loop that takes the time."
+      },
+      {
+        "icon": "zap",
+        "title": "Fix the cause",
+        "text": "Rewrite the query or change the algorithm. This is what it did for our grace-rule batch job:"
+      },
+      {
+        "icon": "layers",
+        "title": "Split what's left",
+        "text": "Cut big work into small batches that a queue can run."
+      },
+      {
+        "icon": "chart",
+        "title": "Show progress",
+        "text": "Give people a live count of what's done, waiting or failed."
+      }
+    ],
+    "beforeHours": 10,
+    "afterHours": 3
+  },
+  "mainSkills": [
+    {
+      "name": "Python",
+      "icon": "python",
+      "text": "My language for AI, data and automation. In my projects it runs web APIs, trains and tests a prediction model, and talks to AI models.",
+      "filter": "python",
+      "usedWith": [
+        {
+          "icon": "fastapi",
+          "label": "FastAPI"
+        },
+        {
+          "icon": "pandas",
+          "label": "pandas"
+        },
+        {
+          "icon": "numpy",
+          "label": "NumPy"
+        },
+        {
+          "icon": "sklearn",
+          "label": "scikit-learn"
+        },
+        {
+          "icon": "db",
+          "label": "MySQL"
+        }
+      ]
+    },
+    {
+      "name": "Node.js",
+      "icon": "node",
+      "text": "My main tool for backends. I use it for REST APIs, live updates with Socket.io, and the AI tool for slow SQL that I built at work.",
+      "filter": "node",
+      "usedWith": [
+        {
+          "icon": "ts",
+          "label": "TypeScript"
+        },
+        {
+          "icon": "express",
+          "label": "Express"
+        },
+        {
+          "icon": "socketio",
+          "label": "Socket.io"
+        },
+        {
+          "icon": "redis",
+          "label": "Redis"
+        },
+        {
+          "icon": "jest",
+          "label": "Jest"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programming languages",
+      "items": [
+        {
+          "icon": "python",
+          "label": "Python"
+        },
+        {
+          "icon": "ts",
+          "label": "TypeScript"
+        },
+        {
+          "icon": "js",
+          "label": "JavaScript (ES6+)"
+        }
+      ]
+    },
+    {
+      "group": "Frameworks and tools",
+      "items": [
+        {
+          "icon": "node",
+          "label": "Node.js"
+        },
+        {
+          "icon": "express",
+          "label": "Express"
+        },
+        {
+          "icon": "react",
+          "label": "React"
+        },
+        {
+          "icon": "socketio",
+          "label": "Socket.io"
+        },
+        {
+          "icon": "jest",
+          "label": "Jest"
+        }
+      ]
+    },
+    {
+      "group": "Databases and caching",
+      "items": [
+        {
+          "icon": "db",
+          "label": "MySQL"
+        },
+        {
+          "icon": "mongodb",
+          "label": "MongoDB"
+        },
+        {
+          "icon": "redis",
+          "label": "Redis"
+        },
+        {
+          "icon": "sequelize",
+          "label": "Sequelize"
+        },
+        {
+          "icon": "layers",
+          "label": "Mongoose"
+        }
+      ]
+    },
+    {
+      "group": "DevOps and cloud",
+      "items": [
+        {
+          "icon": "docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "k8s",
+          "label": "Kubernetes"
+        },
+        {
+          "icon": "cloud",
+          "label": "AWS (EC2, S3)"
+        },
+        {
+          "icon": "actions",
+          "label": "GitHub Actions"
+        },
+        {
+          "icon": "jenkins",
+          "label": "Jenkins"
+        },
+        {
+          "icon": "linux",
+          "label": "Linux and shell"
+        }
+      ]
+    },
+    {
+      "group": "Architecture and AI",
+      "items": [
+        {
+          "icon": "network",
+          "label": "Microservices"
+        },
+        {
+          "icon": "workflow",
+          "label": "System design"
+        },
+        {
+          "icon": "server",
+          "label": "REST APIs and gateways"
+        },
+        {
+          "icon": "gemini",
+          "label": "Gemini API"
+        },
+        {
+          "icon": "timer",
+          "label": "Query optimisation"
+        }
+      ]
+    },
+    {
+      "group": "Soft skills",
+      "items": [
+        {
+          "icon": "users",
+          "label": "Team leadership"
+        },
+        {
+          "icon": "review",
+          "label": "Code reviews"
+        },
+        {
+          "icon": "route",
+          "label": "End-to-end ownership"
+        },
+        {
+          "icon": "idea",
+          "label": "Problem solving"
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "key": "python",
+      "label": "Python",
+      "icon": "python"
+    },
+    {
+      "key": "node",
+      "label": "Node.js",
+      "icon": "node"
+    },
+    {
+      "key": "react",
+      "label": "React",
+      "icon": "react"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "icon": "gemini"
+    }
+  ],
+  "projects": [
+    {
+      "name": "CollabSphere",
+      "tagline": "Real-time team chat",
+      "filters": [
+        "node",
+        "react"
+      ],
+      "flowLabel": "How a message travels",
+      "flow": [
+        {
+          "icon": "react",
+          "label": "React app"
+        },
+        {
+          "icon": "socketio",
+          "label": "Socket gateway"
+        },
+        {
+          "icon": "key",
+          "label": "API gateway"
+        },
+        {
+          "icon": "mongodb",
+          "label": "Saved message"
+        }
+      ],
+      "problem": "A team chat has to show a new message to everyone in the channel at once and still store it safely. CollabSphere gives live connections and saved data their own services, so each can scale by itself.",
+      "how": [
+        "The socket gateway pushes a message to the channel, then saves it through the API gateway.",
+        "The API gateway checks JWTs and handles users, organisations and channels.",
+        "Redis tracks who is online and caches repeated lookups. MySQL holds teams, MongoDB holds messages."
+      ],
+      "tech": [
+        "Node.js",
+        "TypeScript",
+        "React",
+        "Socket.io",
+        "Redis",
+        "MySQL",
+        "MongoDB",
+        "Docker"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/CollabSphere",
+      "demo": "",
+      "note": ""
+    },
+    {
+      "name": "AI Tuition",
+      "tagline": "AI tutor for machine learning",
+      "filters": [
+        "python",
+        "ai"
+      ],
+      "flowLabel": "How a topic is learned",
+      "flow": [
+        {
+          "icon": "book",
+          "label": "Short lesson"
+        },
+        {
+          "icon": "python",
+          "label": "Exercise"
+        },
+        {
+          "icon": "file",
+          "label": "Quiz"
+        },
+        {
+          "icon": "pass",
+          "label": "Next topic"
+        }
+      ],
+      "problem": "Learning machine learning after work means short lessons on a phone. AI Tuition teaches one small topic at a time and moves on only when you pass its quiz.",
+      "how": [
+        "A FastAPI server streams lessons and answers from Claude.",
+        "A quiz score of 70% or more opens the next of 106 topics.",
+        "Progress, quiz results and weak areas are kept in MySQL, so the tutor remembers them."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "MySQL",
+        "Claude",
+        "JavaScript"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/AI-Projects/tree/email-hr-referrals-inbox/tuition_bot",
+      "demo": "",
+      "note": "Personal project, coded with Claude Code"
+    },
+    {
+      "name": "NexQuery AI",
+      "tagline": "AI assistant for slow SQL",
+      "filters": [
+        "node",
+        "react",
+        "ai"
+      ],
+      "flowLabel": "How a slow query is handled",
+      "flow": [
+        {
+          "icon": "log",
+          "label": "Query log"
+        },
+        {
+          "icon": "shield",
+          "label": "Mask values"
+        },
+        {
+          "icon": "gemini",
+          "label": "Ask Gemini"
+        },
+        {
+          "icon": "zap",
+          "label": "Live alert"
+        }
+      ],
+      "problem": "Slow SQL often goes unnoticed until users complain. NexQuery reads the query log, raises an alert when a query is slow and asks Gemini to suggest a faster version.",
+      "how": [
+        "Emails and other text values are masked before a query goes to Gemini.",
+        "The database schema is cached in Redis to give each suggestion context.",
+        "Index suggestions come out as ready migrations, and alerts reach a React dashboard."
+      ],
+      "tech": [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "React",
+        "Socket.io",
+        "Redis",
+        "Gemini API"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/NexQuery_AI",
+      "demo": "",
+      "note": ""
+    },
+    {
+      "name": "StockBot",
+      "tagline": "Stock research with a tested model",
+      "filters": [
+        "python",
+        "ai"
+      ],
+      "flowLabel": "How the model is tested",
+      "flow": [
+        {
+          "icon": "pandas",
+          "label": "10 years of prices"
+        },
+        {
+          "icon": "sklearn",
+          "label": "Train a model"
+        },
+        {
+          "icon": "flask",
+          "label": "Test unseen years"
+        },
+        {
+          "icon": "chart",
+          "label": "Show the score"
+        }
+      ],
+      "problem": "Most stock tips come with no track record. StockBot learns from 10 years of prices, tests its model on about 5 years it had never seen, and shows that score with its suggestions.",
+      "how": [
+        "A scikit-learn gradient-boosting model ranks about 110 large Indian companies.",
+        "Testing walks through roughly the last 5 years and retrains 8 times on the way.",
+        "When the edge is small or missing, the app says so. It's a research tool, not investment advice."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "pandas",
+        "NumPy",
+        "scikit-learn"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/AI-Projects/tree/email-hr-referrals-inbox/stock_bot",
+      "demo": "",
+      "note": "Personal project, coded with Claude Code"
+    },
+    {
+      "name": "FindMeal",
+      "tagline": "Food ordering app",
+      "filters": [
+        "node"
+      ],
+      "flowLabel": "How an order is placed",
+      "flow": [
+        {
+          "icon": "login",
+          "label": "Sign in"
+        },
+        {
+          "icon": "search",
+          "label": "Search"
+        },
+        {
+          "icon": "utensils",
+          "label": "Meal page"
+        },
+        {
+          "icon": "receipt",
+          "label": "Order"
+        }
+      ],
+      "problem": "Choosing a meal, checking what goes into it and ordering it usually means three different sites. FindMeal puts search, meal details and orders behind one sign-in.",
+      "how": [
+        "Passport.js handles sign-in with a password, Google, GitHub or Facebook.",
+        "People can like, comment on and save meals, and look back at past orders.",
+        "MongoDB stores users, meals, comments and orders. Nodemailer sends one-time passwords."
+      ],
+      "tech": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "EJS",
+        "Passport.js",
+        "JavaScript"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/Fast-Food-Clone",
+      "demo": "https://fast-food-clone.onrender.com/",
+      "note": "The demo can take 30 seconds to wake up"
+    },
+    {
+      "name": "DB Console",
+      "tagline": "MySQL from a phone, safely",
+      "filters": [
+        "python"
+      ],
+      "flowLabel": "How a query runs",
+      "flow": [
+        {
+          "icon": "phone",
+          "label": "Phone"
+        },
+        {
+          "icon": "lock",
+          "label": "Access check"
+        },
+        {
+          "icon": "db",
+          "label": "Read-only query"
+        },
+        {
+          "icon": "log",
+          "label": "Logged"
+        }
+      ],
+      "problem": "One wrong tap on a live database can do real damage. DB Console lets you browse and query MySQL from a phone, where reads can't change anything and every write asks first.",
+      "how": [
+        "SELECT, SHOW, DESCRIBE and EXPLAIN run inside a read-only transaction.",
+        "Reads that take longer than 20 seconds are stopped.",
+        "Every statement is logged with its time, device and row count."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "MySQL",
+        "JavaScript"
+      ],
+      "github": "https://github.com/abhishekbhadoriya421/AI-Projects/tree/main/db_console",
+      "demo": "",
+      "note": "Personal project, coded with Claude Code"
+    }
+  ],
+  "experience": [
+    {
+      "when": "Mar 2024 to now",
+      "current": true,
+      "title": "Software Developer",
+      "place": "Samarth E-Gov, education software",
+      "points": [
+        "Led the team that built the student-promotion system from scratch. It moves up to **100,000 students** to the next term **within an hour**, using Redis-backed queues in batches of 5,000.",
+        "Cut the grace-rule batch job **from 10 hours to 3** with better queries and a better algorithm.",
+        "Built an internal AI tool with Node.js, TypeScript and the Gemini API that finds slow SQL, suggests faster queries and sends live alerts to a React dashboard.",
+        "Designed microservices and deployed them on AWS (EC2, S3) with Docker and Kubernetes. Set up CI/CD with GitHub Actions and Jenkins, plus automated tests in Jest.",
+        "Built APIs that handle **thousands of concurrent requests**, with rate limiting, request validation and central logging.",
+        "Made a roll-number generator that follows each university's own format, with a terminal tool for staff."
+      ],
+      "tech": [
+        "Node.js",
+        "TypeScript",
+        "React",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Jenkins"
+      ]
+    },
+    {
+      "when": "2025 to now",
+      "current": true,
+      "title": "Master of Computer Applications (MCA)",
+      "place": "Lovely Professional University",
+      "points": [],
+      "tech": []
+    },
+    {
+      "when": "2020 to 2023",
+      "current": false,
+      "title": "Bachelor of Computer Applications (BCA)",
+      "place": "Maharshi Dayanand University",
+      "points": [],
+      "tech": []
+    },
+    {
+      "when": "Certificates",
+      "current": false,
+      "title": "Coding Ninjas Career Camp",
+      "place": "Introduction to Java, Data Structures, Front End and Back End",
+      "points": [],
+      "tech": []
+    }
+  ],
+  "contact": {
+    "text": "Have a backend or AI project, a role to discuss, or a job that runs too slowly? Send me a message.",
+    "formEndpoint": ""
+  },
+  "seo": {
+    "url": "https://abhishekbhadoriya421.github.io/Portfolio/",
+    "title": "Abhishek Bhadoriya | Python and Node.js backend developer",
+    "description": "Abhishek Bhadoriya is a backend-focused full-stack developer working in Python, Node.js and TypeScript. See projects, skills, experience and contact details.",
+    "shareText": "I turn 10-hour jobs into 3-hour ones. Projects, skills and experience."
+  }
+}
