@@ -5,8 +5,8 @@
   "city": "Faridabad",
   "region": "Haryana",
   "country": "India",
-  "photo": "",
-  "headline": "Python and Node.js backend developer who turns 10-hour jobs into 3-hour ones.",
+  "photo": "photo.jpg?v=cad282c8",
+  "headline": "backend developer",
   "intro": "I build APIs, queues and live dashboards with Node.js, and AI and data projects with Python.",
   "resumeFile": "Abhishek_Bhadoriya_Resume.pdf",
   "links": {
