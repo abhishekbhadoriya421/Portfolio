@@ -409,16 +409,16 @@ SIZE = <span class="n">5_000</span>
         <article class="glass card reveal" data-tags="python" style="--d:0.08s">
           <ol class="flow" aria-label="How a query runs"><li><b><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></b>Phone</li><li><b><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></b>Access check</li><li><b><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg></b>Read-only query</li><li><b><svg class="ic" aria-hidden="true"><use href="#i-log"/></svg></b>Logged</li></ol>
           <div class="flex grow flex-col gap-4 p-6 sm:p-7">
-            <div><h3 class="text-2xl leading-tight tracking-tight">DB Console</h3><p class="mt-1 text-soft">MySQL from a phone, safely</p></div>
+            <div><h3 class="text-2xl leading-tight tracking-tight">DB Console</h3><p class="mt-1 text-soft">Your databases from a phone, safely</p></div>
             <div class="tabs" role="tablist" aria-label="About DB Console">
               <button type="button" role="tab" id="p5-a" aria-controls="p5-1" aria-selected="true">Problem</button>
               <button type="button" role="tab" id="p5-b" aria-controls="p5-2" aria-selected="false" tabindex="-1">How it works</button>
             </div>
             <div class="panes">
-              <div role="tabpanel" id="p5-1" aria-labelledby="p5-a" class="on"><p>One wrong tap on a live database can do real damage. DB Console lets you browse and query MySQL from a phone, where reads can&#39;t change anything and every write asks first.</p></div>
-              <div role="tabpanel" id="p5-2" aria-labelledby="p5-b"><ul><li>SELECT, SHOW, DESCRIBE and EXPLAIN run inside a read-only transaction.</li><li>Reads that take longer than 20 seconds are stopped.</li><li>Every statement is logged with its time, device and row count.</li></ul></div>
+              <div role="tabpanel" id="p5-1" aria-labelledby="p5-a" class="on"><p>One wrong tap on a live database can do real damage. DB Console connects to MySQL, PostgreSQL or SQLite with an access key. You browse and query from a phone, where reads can&#39;t change anything and every write asks first.</p></div>
+              <div role="tabpanel" id="p5-2" aria-labelledby="p5-b"><ul><li>Access keys are tested, then saved encrypted.</li><li>SELECT, SHOW, DESCRIBE and EXPLAIN run in the database&#39;s own read-only mode.</li><li>Reads that take longer than 20 seconds are stopped.</li><li>Every statement is logged with its database, time, device and row count.</li></ul></div>
             </div>
-            <ul class="mt-auto flex flex-wrap gap-2 pt-1" aria-label="Built with"><li class="tag is-python"><svg class="ic" aria-hidden="true"><use href="#i-python"/></svg>Python</li><li class="tag">FastAPI</li><li class="tag">MySQL</li><li class="tag">JavaScript</li></ul>
+            <ul class="mt-auto flex flex-wrap gap-2 pt-1" aria-label="Built with"><li class="tag is-python"><svg class="ic" aria-hidden="true"><use href="#i-python"/></svg>Python</li><li class="tag">FastAPI</li><li class="tag">SQLAlchemy</li><li class="tag">MySQL</li><li class="tag">PostgreSQL</li><li class="tag">SQLite</li><li class="tag">JavaScript</li></ul>
             <div class="flex flex-wrap items-center gap-x-6">
               <a class="card-link" href="https://github.com/abhishekbhadoriya421/AI-Projects/tree/main/db_console" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only">: DB Console</span></a>
               <span class="text-sm text-soft">Personal project, coded with Claude Code</span>

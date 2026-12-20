@@ -495,7 +495,7 @@
     },
     {
       "name": "DB Console",
-      "tagline": "MySQL from a phone, safely",
+      "tagline": "Your databases from a phone, safely",
       "filters": [
         "python"
       ],
@@ -518,16 +518,20 @@
           "label": "Logged"
         }
       ],
-      "problem": "One wrong tap on a live database can do real damage. DB Console lets you browse and query MySQL from a phone, where reads can't change anything and every write asks first.",
+      "problem": "One wrong tap on a live database can do real damage. DB Console connects to MySQL, PostgreSQL or SQLite with an access key. You browse and query from a phone, where reads can't change anything and every write asks first.",
       "how": [
-        "SELECT, SHOW, DESCRIBE and EXPLAIN run inside a read-only transaction.",
+        "Access keys are tested, then saved encrypted.",
+        "SELECT, SHOW, DESCRIBE and EXPLAIN run in the database's own read-only mode.",
         "Reads that take longer than 20 seconds are stopped.",
-        "Every statement is logged with its time, device and row count."
+        "Every statement is logged with its database, time, device and row count."
       ],
       "tech": [
         "Python",
         "FastAPI",
+        "SQLAlchemy",
         "MySQL",
+        "PostgreSQL",
+        "SQLite",
         "JavaScript"
       ],
       "github": "https://github.com/abhishekbhadoriya421/AI-Projects/tree/main/db_console",
